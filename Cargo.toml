@@ -1,12 +1,13 @@
 [package]
-name = "n1_calc"
+name = "TS525-N1-Calculator"
 version = "0.1.0"
 edition = "2024"
+license = "GPL-3"
 
 [lib]
 path = "src/lib.rs"
 bench = true
-crate-type = ["dylib"]
+crate-type = ["cdylib"]
 
 [dependencies]
-xplm-sys = "0.6.0"
+xplm = "0.5.2"
