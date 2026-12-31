@@ -9,6 +9,9 @@ The current plan is to do this by using a plugin to instance an object onto the 
 doesn't support manipulators, the current idea is to hijack the existing manipulators for the window this installation
 usually replaces.
 
+## Acknowledgements
+All of the N1 data in the `/data` folder is derived from the community-made TorqueSim 525 Performance Manual. To download the original document and view a list of contributors, check out their forum download here: [forums.x-pilot.com/files/file/1613-torquesim-cessna-citation-525-performance-manual/](https://forums.x-pilot.com/files/file/1613-torquesim-cessna-citation-525-performance-manual/)
+
 ## AI Policy
 Contributions made by (or with the assistance of) AI generation tools are strongly discouraged and may be flat out
 rejected.
