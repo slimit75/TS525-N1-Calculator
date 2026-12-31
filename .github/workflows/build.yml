@@ -1,0 +1,25 @@
+name: build.yml
+on:
+  push
+
+jobs:
+  build:
+    strategy:
+      matrix:
+        os:
+          - ubuntu-latest
+          - windows-latest
+          - macos-latest
+
+    runs-on: ${{matrix.os}}
+
+    steps:
+      - uses: actions/checkout@v7.0.1
+
+      - name: Build
+        run: cargo build --release --verbose
+        
+      - uses: actions/upload-artifact@v7.0.2
+        with:
+          name: ${{runner.os}} Binaries
+          path: target/release/*
